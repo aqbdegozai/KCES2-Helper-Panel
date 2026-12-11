@@ -42,4 +42,4 @@ KCES2 には補助パネルと起動フック、COM3D2.5 には起動補助と K
 
 ---
 
-[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai?tab=repositories)
+[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/blob/main/PLUGINS.md)
